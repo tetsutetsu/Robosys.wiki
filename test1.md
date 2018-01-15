@@ -1,42 +1,21 @@
-# myled.c
+# 内容
 
-RaspBerry Pi 3 Model B のLEDを点灯させるデバイスドライバ
+講義内で出来なかった部分の解決
+改造点はなし
 
-# 各bashファイルの説明
+#プログラム
 
-### flas.bash
-`bash flash.bash n m`
-
-n：点滅回数
-
-m：点滅の秒間隔
-
-###flash_loop.bash
-`bash flash_loop.bash m`
-
-m：点滅の秒間隔
-
-点滅回数制限なし
-
-###flash_loop_random.bash
-`bash flash_loop_random.bash`
-
-ランダム(5秒以内)の間隔で点滅
-
-点滅回数制限なし
-
-# 配線
-RaspBerry Pi 3 Model B のGPIO25にLEDを接続する
-
+講義内で使用したプログラムを利用
 
 # 使用例
-    ~$ make
-    ~$ sudo insmod myled.ko
-    ~$ sudo chmod 666 /dev/myled0
-    ~$ bash flash.bash 5 1 
-    ~$ bash flash_loop.bash 1
-    ~$ bash flash_loop_random.bash
-    ~$ sudo rmmod myled
-
+    ~$ roslaunch mypkg mypkg.launch
+catkin_ws/src/mypkg/launch/mypkg.launchにて、登録されている各ノードを自動で起動
+インターネットにて，
+http://パソコンのローカルIPアドレス:8000
+を検索
+nodeのcount.pyのcountのdateが表示されている
+　　~$ ^c (CTRL+C)
+にて終了
+　　　
 # 動画URL(YouTube)
-<https://youtu.be/8c4Sxfx2lgU>
+<https://youtu.be/QgqHjG2TNL0>
